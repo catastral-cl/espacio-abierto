@@ -12,7 +12,7 @@ muestra, y se sirve en **`lab.catastral.cl/<proyecto>`**. Sin registro, sin muro
 
 | Proyecto | Qué entrega | Repositorio | En línea |
 |---|---|---|---|
-| Ficha de un predio | Todo lo público de un rol SII en una sola página: avalúo y contribuciones con su serie, construcciones, polígono, compraventas inscritas con fecha y monto, ventas cercanas y norma del plan regulador | [`ficha-predio`](https://github.com/catastral-cl/ficha-predio) | `lab.catastral.cl/ficha` (en construcción) |
+| Ficha de un predio | Todo lo público de un rol SII en una sola página: avalúo y contribuciones con su serie, construcciones, polígono, compraventas inscritas con fecha y monto, ventas cercanas y norma del plan regulador | [`ficha-predio`](https://github.com/catastral-cl/ficha-predio) | [lab.catastral.cl/ficha](https://lab.catastral.cl/ficha) |
 
 ## Reglas del espacio
 
