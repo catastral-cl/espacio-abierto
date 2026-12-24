@@ -5,5 +5,5 @@ set -euo pipefail
 VPS="${DEPLOY_HOST:?define DEPLOY_HOST=usuario@servidor}"; DEST="${DEPLOY_DEST:-/var/www/lab.catastral.cl}"
 DRY=""; [ "${1:-}" = "--dry-run" ] && DRY="--dry-run"
 cd "$(dirname "$0")"
-rsync -av $DRY --chmod=F644,D755 web/index.html web/favicon.svg "$VPS:$DEST/"
+rsync -av $DRY --chmod=Fu=rw,Fgo=r,Du=rwx,Dgo=rx web/index.html web/favicon.svg "$VPS:$DEST/"
 [ -z "$DRY" ] && curl -s -o /dev/null -w "lab.catastral.cl -> %{http_code}\n" https://lab.catastral.cl/
