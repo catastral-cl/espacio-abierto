@@ -1,0 +1,40 @@
+<p align="center"><img src="marca/logo-catastral.svg" width="96" alt="Catastral"></p>
+
+# Espacio abierto
+
+Proyectos de **[catastral.cl](https://catastral.cl)** publicados gratis para la comunidad inmobiliaria de Chile:
+corredores, tasadores, arquitectos, estudiantes, periodistas y cualquiera que necesite entender un predio.
+
+Cada proyecto vive en su propio repositorio de esta organización, con su código, su método y sus datos de
+muestra, y se sirve en **`lab.catastral.cl/<proyecto>`**. Sin registro, sin muro de pago, sin letra chica.
+
+## Proyectos
+
+| Proyecto | Qué entrega | Repositorio | En línea |
+|---|---|---|---|
+| Ficha de un predio | Todo lo público de un rol SII en una sola página: avalúo y contribuciones con su serie, construcciones, polígono, compraventas inscritas con fecha y monto, ventas cercanas y norma del plan regulador | [`ficha-predio`](https://github.com/catastral-cl/ficha-predio) | `lab.catastral.cl/ficha` (en construcción) |
+
+## Reglas del espacio
+
+- **Gratis de verdad.** Lo que se publica aquí no pide correo, no vende un informe completo ni esconde cifras.
+- **Fuentes públicas, declaradas.** Catastro del SII, formularios 2890 (compraventas que los Conservadores informan al SII),
+  Tesorería General de la República, planes reguladores. Cada proyecto dice de dónde sale cada número y hasta dónde llega.
+- **Sin personas.** Ningún proyecto publica el dueño de un predio, su RUT ni sus contactos. El predio es la unidad; la persona no.
+- **Reproducible.** El código que produce cada resultado está en el repositorio; los datos masivos no, pero se explica cómo obtenerlos.
+- **El avalúo fiscal no es un precio de venta.** Se repite en cada ficha porque se confunde seguido.
+
+## Cómo se arma un proyecto nuevo
+
+1. Un repositorio público en esta organización, con `README.md`, `LICENSE` (MIT para el código) y un `METODOLOGIA.md` cuando hay cifras.
+2. Una carpeta `web/` que se publica tal cual en `lab.catastral.cl/<proyecto>` con el `deploy.sh` del repositorio
+   (el servidor se pasa por la variable `DEPLOY_HOST`; nunca se escribe en el repositorio).
+3. Una fila en la tabla de arriba y una tarjeta en `web/index.html` de este repositorio.
+
+## Licencia
+
+Código bajo licencia MIT (`LICENSE`). Los datos derivados del SII y de otras fuentes públicas se publican con su fuente;
+revisa las condiciones de cada fuente antes de redistribuirlos.
+
+---
+
+Un proyecto de [Tremen](https://tremen.tech) · [catastral.cl](https://catastral.cl)

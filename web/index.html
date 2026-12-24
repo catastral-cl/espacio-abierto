@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<title>Espacio abierto · catastral.cl</title>
+<meta name="description" content="Proyectos gratis de catastral.cl para la comunidad inmobiliaria de Chile: datos públicos del predio, sin registro ni muro de pago.">
+<meta name="robots" content="index, follow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #ffffff; --bg-alt: #f1f5f9; --text: #0f172a; --text-2: #475569; --text-3: #94a3b8;
+    --border: #e2e8f0; --lima: #a3e635;
+    --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+    --font-serif: 'DM Serif Display', Georgia, serif;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: var(--bg); color: var(--text); font-family: var(--font-sans); line-height: 1.55; -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 4rem 1.25rem 5rem; }
+  header { margin-bottom: 3rem; }
+  .kicker { display: flex; align-items: center; gap: .6rem; font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; color: var(--text-3); margin-bottom: 1rem; }
+  .kicker a { color: inherit; text-decoration: none; }
+  .kicker a:hover { color: var(--text); }
+  .kicker svg { width: 22px; height: 22px; }
+  h1 { font-family: var(--font-serif); font-weight: 400; font-size: 2.6rem; line-height: 1.1; }
+  .intro { color: var(--text-2); margin-top: 1rem; max-width: 56ch; }
+  .reglas { margin-top: 1.25rem; display: flex; flex-wrap: wrap; gap: .5rem; }
+  .reglas span { font-size: .8rem; padding: .25rem .6rem; background: var(--bg-alt); border-radius: 999px; color: var(--text-2); }
+  .reglas span b { color: var(--text); font-weight: 500; }
+  ul.proyectos { list-style: none; display: grid; gap: 1rem; }
+  .card { display: block; border: 1px solid var(--border); padding: 1.5rem 1.5rem 1.4rem; text-decoration: none; color: inherit; transition: border-color .15s ease; position: relative; }
+  .card:hover { border-color: var(--text); }
+  .card h2 { font-family: var(--font-serif); font-weight: 400; font-size: 1.45rem; line-height: 1.2; }
+  .card h2 .arrow { display: inline-block; transition: transform .15s ease; }
+  .card:hover h2 .arrow { transform: translateX(4px); }
+  .card p { color: var(--text-2); margin-top: .5rem; font-size: .95rem; }
+  .card .meta { color: var(--text-3); font-size: .8rem; margin-top: .9rem; letter-spacing: .04em; }
+  .card .estado { position: absolute; top: 1.1rem; right: 1.1rem; font-size: .7rem; letter-spacing: .08em; text-transform: uppercase; padding: .2rem .5rem; border-radius: 999px; background: var(--lima); color: var(--text); }
+  footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--border); color: var(--text-3); font-size: .85rem; }
+  footer a { color: var(--text-2); text-decoration: none; }
+  footer a:hover { color: var(--text); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="kicker">
+      <svg viewBox="4 2 96 96" aria-hidden="true"><g fill="none" stroke="#0f172a" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"><path d="M40 17 L60 8 L92 30 L43.7 55 Z" fill="#a3e635" stroke="none"/><path d="M12 30 L60 8 L92 30 L84 86 L18 92 Z"/><path d="M40 17 L47 89"/><path d="M43.7 55 L92 30"/></g></svg>
+      <a href="https://catastral.cl">catastral.cl</a> — espacio abierto
+    </div>
+    <h1>Datos del predio, gratis para la comunidad inmobiliaria</h1>
+    <p class="intro">Proyectos de catastral.cl publicados sin registro ni muro de pago, con su código y su
+    método en <a href="https://github.com/catastral-cl" style="color:inherit">github.com/catastral-cl</a>.
+    Fuentes públicas, declaradas en cada página. Ningún proyecto publica personas: el predio es la unidad.</p>
+    <div class="reglas">
+      <span><b>Gratis</b> · sin correo ni informe de pago</span>
+      <span><b>Fuentes</b> · SII · F.2890 · TGR · planes reguladores</span>
+      <span><b>Sin personas</b> · ni dueño, ni RUT, ni contactos</span>
+      <span><b>Abierto</b> · código MIT</span>
+    </div>
+  </header>
+
+  <ul class="proyectos">
+    <li><a class="card" href="/ficha">
+      <span class="estado">en construcción</span>
+      <h2>Ficha de un predio <span class="arrow">→</span></h2>
+      <p>Todo lo público de un rol del SII en una sola página: avalúo fiscal y contribuciones con su serie
+      semestral, construcciones y superficies, polígono, compraventas inscritas con fecha y monto, ventas
+      cercanas y la norma del plan regulador. Lo que otros cobran por ver, aquí a la vista.</p>
+      <div class="meta">Ficha por rol · Catastro SII · F.2890 · TGR · PRC</div>
+    </a></li>
+  </ul>
+
+  <footer>
+    <a href="https://catastral.cl">catastral.cl</a> · datos catastrales de Chile ·
+    <a href="https://github.com/catastral-cl/espacio-abierto">cómo se arma un proyecto</a> ·
+    <a href="https://exp.catastral.cl">experimentos</a>
+  </footer>
+</div>
+</body>
+</html>
