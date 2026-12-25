@@ -21,8 +21,8 @@
   body { background: var(--bg); color: var(--text); font-family: var(--font-sans); line-height: 1.55; -webkit-font-smoothing: antialiased; }
   .wrap { max-width: 720px; margin: 0 auto; padding: 3rem 1.25rem 5rem; }
   /* hero: banda oscura a todo el ancho, texto en el mismo ancho de lectura */
-  .hero { background: var(--text); color: #fff; padding: 3.5rem 1.25rem 3rem; }
-  .hero .in { max-width: 720px; margin: 0 auto; }
+  .hero { background: var(--text); color: #fff; padding: 3.5rem 0 3rem; }
+  .hero .in { max-width: 720px; margin: 0 auto; padding: 0 1.25rem; }   /* mismo borde que .wrap */
   .hero .kicker { color: #94a3b8; }
   .hero .kicker a:hover { color: #fff; }
   .hero .kicker svg path { stroke: #fff; }
@@ -43,7 +43,7 @@
   .kicker a:hover { color: var(--text); }
   .kicker svg { width: 22px; height: 22px; }
   h1 { font-family: var(--font-serif); font-weight: 400; font-size: 2.6rem; line-height: 1.1; }
-  @media (max-width: 600px) { .hero h1 { font-size: 2.2rem; } .hero { padding: 2.5rem 1.25rem 2.25rem; } }
+  @media (max-width: 600px) { .hero h1 { font-size: 2.2rem; } .hero { padding: 2.5rem 0 2.25rem; } }
   .intro { color: var(--text-2); margin-top: 1rem; max-width: 56ch; }
   .reglas { margin-top: 1.25rem; display: flex; flex-wrap: wrap; gap: .5rem; }
   .reglas span { font-size: .8rem; padding: .25rem .6rem; background: var(--bg-alt); border-radius: 999px; color: var(--text-2); }
