@@ -15,7 +15,7 @@ El nombre público del espacio es **Lab Catastral**: la portada de lab.catastral
 |---|---|---|---|
 | Ficha de un predio | Todo lo público de un rol SII en una sola página: avalúo y contribuciones con su serie, construcciones, polígono, compraventas inscritas con fecha y monto, ventas cercanas y norma del plan regulador | [`ficha-predio`](https://github.com/catastral-cl/ficha-predio) | [lab.catastral.cl/ficha](https://lab.catastral.cl/ficha) |
 | El suelo agrícola que riega el Mapocho | Cuánto suelo agrícola de la RM y San Antonio queda junto a los ríos y canales que llevan el agua del derrame de Los Bronces (2026), predio por predio: viz 3D, tablas de predios expuestos, clase de suelo SII, uso de la tierra CIREN y derechos de agua DGA | [derrame-mapocho-maipo](https://github.com/catastral-cl/derrame-mapocho-maipo) | [exp.catastral.cl/derrame](https://exp.catastral.cl/derrame) |
-| Tasación abierta | Fórmulas de tasación de la literatura aplicadas a Chile con la fuente de cada término, el tratamiento de los datos y el error medido; primer bloque: índice de precios por ventas repetidas validado contra el IPV del Banco Central | [tasacion-abierta](https://github.com/catastral-cl/tasacion-abierta) | en construcción |
+| Tasación abierta | Fórmulas de tasación de la literatura aplicadas a Chile con la fuente de cada término, el tratamiento de los datos y el error medido; primer bloque: índice de precios por ventas repetidas validado contra el IPV del Banco Central | se abre al terminar | en construcción (repo privado mientras se construye) |
 
 ## Reglas del espacio
 
