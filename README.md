@@ -1,12 +1,13 @@
 <p align="center"><img src="marca/logo-catastral.svg" width="96" alt="Catastral"></p>
 
-# Espacio abierto
+# Espacio abierto · Lab Catastral
 
 Proyectos de **[catastral.cl](https://catastral.cl)** publicados gratis para la comunidad inmobiliaria de Chile:
 corredores, tasadores, arquitectos, estudiantes, periodistas y cualquiera que necesite entender un predio.
 
 Cada proyecto vive en su propio repositorio de esta organización, con su código, su método y sus datos de
 muestra, y se sirve en **`lab.catastral.cl/<proyecto>`**. Sin registro, sin muro de pago, sin letra chica.
+El nombre público del espacio es **Lab Catastral**: la portada de lab.catastral.cl explica qué es y por qué es abierto.
 
 ## Proyectos
 
@@ -22,6 +23,12 @@ muestra, y se sirve en **`lab.catastral.cl/<proyecto>`**. Sin registro, sin muro
 - **Sin personas.** Ningún proyecto publica el dueño de un predio, su RUT ni sus contactos. El predio es la unidad; la persona no.
 - **Reproducible.** El código que produce cada resultado está en el repositorio; los datos masivos no, pero se explica cómo obtenerlos.
 - **El avalúo fiscal no es un precio de venta.** Se repite en cada ficha porque se confunde seguido.
+
+## Contribuir y seguridad
+
+Las reglas para reportar errores, proponer cambios y avisar vulnerabilidades son las mismas en todos los repositorios
+de la organización: [`CONTRIBUTING.md`](https://github.com/catastral-cl/.github/blob/main/CONTRIBUTING.md) y
+[`SECURITY.md`](https://github.com/catastral-cl/.github/blob/main/SECURITY.md).
 
 ## Cómo se arma un proyecto nuevo
 
