@@ -37,8 +37,20 @@
   .hero .cta a { color: #cbd5e1; font-size: .95rem; text-decoration: none; }
   .hero .cta a:hover { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
   .hero .cta a:first-child { color: #fff; font-weight: 500; }
+  .hero .cta a.sec { color: #fff; padding: .5rem .9rem; border: 1px solid #475569; border-radius: 6px; }
+  .hero .cta a.sec:hover { border-color: var(--lima); text-decoration: none; }
   @media (max-width: 600px) { .hero .buscar { grid-template-columns: 1fr; } }
-  .abierto { margin-top: 3rem; padding: 1.25rem 1.5rem; background: var(--bg-alt); border-left: 3px solid var(--lima); border-radius: 0 10px 10px 0; color: var(--text-2); font-size: .92rem; max-width: 64ch; }
+  .volumen { margin-top: 3rem; padding: 1.5rem; border: 1px solid var(--text); border-radius: 10px; }
+  .volumen h2 { font-family: var(--font-serif); font-weight: 400; font-size: 1.45rem; }
+  .volumen p { color: var(--text-2); margin-top: .4rem; }
+  .volumen p a { color: var(--text); font-weight: 500; }
+  .volumen ul { list-style: none; display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1rem; }
+  .volumen li a { display: inline-block; padding: .55rem .9rem; border: 1px solid var(--border); border-radius: 999px; text-decoration: none; color: var(--text-2); font-size: .92rem; transition: border-color .15s ease, background .15s ease; }
+  .volumen li a b { color: var(--text); font-weight: 600; }
+  .volumen li a:hover { border-color: var(--text); background: var(--bg-alt); }
+  .volumen .ext { color: var(--text-3); margin-left: .2rem; }
+  .abierto { margin-top: 2rem; padding: 1.25rem 1.5rem; background: var(--bg-alt); border-left: 3px solid var(--lima); border-radius: 0 10px 10px 0; color: var(--text-2); font-size: .92rem; max-width: 64ch; }
+  .abierto a { color: var(--text); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--lima); }
   .abierto h2 { font-family: var(--font-serif); font-weight: 400; font-size: 1.25rem; color: var(--text); margin-bottom: .4rem; }
   header { margin-bottom: 2.5rem; }
   header h2 { font-family: var(--font-serif); font-weight: 400; font-size: 1.6rem; }
@@ -87,8 +99,8 @@
     <div id="error" role="alert"></div>
     <div class="cta">
       <a href="#proyectos">Ver los proyectos ↓</a>
+      <a class="sec" href="https://catastral.cl">Conocer catastral.cl →</a>
       <a href="https://github.com/catastral-cl">Código y método en GitHub</a>
-      <a href="https://catastral.cl">catastral.cl</a>
     </div>
   </div>
 </section>
@@ -128,14 +140,25 @@
     </a></li>
   </ul>
 
+  <section class="volumen" id="volumen">
+    <h2>¿Necesitas más que un predio?</h2>
+    <p>El Lab consulta de a uno. Para trabajar con una comuna, una región o el país, con API o en la plataforma, eso lo hace <a href="https://catastral.cl">catastral.cl</a>.</p>
+    <ul>
+      <li><a href="https://catastral.cl/comprar"><b>Comprar datos</b> · comunas, regiones, el país <span class="ext">↗</span></a></li>
+      <li><a href="https://developers.catastral.cl"><b>API</b> · para desarrolladores <span class="ext">↗</span></a></li>
+      <li><a href="https://catastral.cl/licencias"><b>Licencias</b> · uso académico y plataforma <span class="ext">↗</span></a></li>
+    </ul>
+  </section>
   <section class="abierto" id="abierto"><h2>¿Por qué abierto?</h2><p> Porque los datos del predio son públicos: los produce el Estado a través
     de diversos actores locales y centrales, como los municipios y sus Direcciones de Obras, los Conservadores de
-    Bienes Raíces y el SII. Lo que faltaba era tenerlos juntos, limpios y a la vista. Catastral.cl vive de servir esos datos en volumen (comunas, regiones, el país, API y
+    Bienes Raíces y el SII. Lo que faltaba era tenerlos juntos, limpios y a la vista. <a href="https://catastral.cl">Catastral.cl</a> vive de servir esos datos en volumen (<a href="https://catastral.cl/comprar">comunas, regiones, el país</a>, <a href="https://developers.catastral.cl">API</a> y
     plataforma) y de vender inteligencia y aplicaciones construidas sobre ellos. El Lab devuelve a la comunidad la consulta de a uno, con el código y el método publicados para
     que cualquiera los revise, los corrija o los mejore.</p></section>
 
   <footer>
-    <a href="https://catastral.cl">catastral.cl, datos catastrales de Chile</a> ·
+    <a href="https://catastral.cl">catastral.cl</a> ·
+    <a href="https://catastral.cl/comprar">comprar datos</a> ·
+    <a href="https://developers.catastral.cl">API</a> ·
     <a href="https://github.com/catastral-cl/espacio-abierto">cómo se arma un proyecto</a> ·
     <a href="https://exp.catastral.cl">experimentos</a>
   </footer>
