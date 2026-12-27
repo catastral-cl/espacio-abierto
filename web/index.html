@@ -27,13 +27,19 @@
   .hero h1 { color: #fff; font-size: 3rem; }
   .hero h1 em { font-style: normal; color: var(--lima); }
   .hero .que { font-size: 1.15rem; color: #e2e8f0; margin-top: 1rem; max-width: 56ch; }
-  .hero .porque { margin-top: 1.5rem; padding-left: 1rem; border-left: 3px solid var(--lima); color: #cbd5e1; max-width: 64ch; font-size: .9rem; }
-  .hero .porque b { color: #fff; font-weight: 500; }
-  .hero .cta { margin-top: 1.75rem; display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; }
-  .hero .cta a { text-decoration: none; font-size: .95rem; padding: .7rem 1.2rem; border-radius: 6px; border: 1px solid #334155; color: #fff; }
-  .hero .cta a:hover { border-color: #fff; }
-  .hero .cta a.pri { background: var(--lima); color: var(--text); border-color: var(--lima); font-weight: 500; }
-  .hero .cta a.pri:hover { background: #bef264; }
+  .hero .buscar { margin-top: 1.5rem; display: grid; grid-template-columns: 200px 1fr auto; gap: .5rem; }
+  .hero .buscar input { font: inherit; padding: .75rem .9rem; border: 1px solid #334155; border-radius: 8px; background: #fff; color: var(--text); min-width: 0; }
+  .hero .buscar input:focus { outline: 2px solid var(--lima); outline-offset: 1px; }
+  .hero .buscar button { font: inherit; font-weight: 600; padding: .75rem 1.2rem; border: 1px solid var(--lima); border-radius: 8px; background: var(--lima); color: var(--text); cursor: pointer; white-space: nowrap; }
+  .hero .buscar button:hover { background: #bef264; }
+  .hero #error { color: #fecaca; font-size: .9rem; margin-top: .5rem; min-height: 1.2em; }
+  .hero .cta { margin-top: 1.25rem; display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; align-items: center; }
+  .hero .cta a { color: #cbd5e1; font-size: .95rem; text-decoration: none; }
+  .hero .cta a:hover { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+  .hero .cta a:first-child { color: #fff; font-weight: 500; }
+  @media (max-width: 600px) { .hero .buscar { grid-template-columns: 1fr; } }
+  .abierto { margin-top: 3rem; padding: 1.25rem 1.5rem; background: var(--bg-alt); border-left: 3px solid var(--lima); border-radius: 0 10px 10px 0; color: var(--text-2); font-size: .92rem; max-width: 64ch; }
+  .abierto h2 { font-family: var(--font-serif); font-weight: 400; font-size: 1.25rem; color: var(--text); margin-bottom: .4rem; }
   header { margin-bottom: 2.5rem; }
   header h2 { font-family: var(--font-serif); font-weight: 400; font-size: 1.6rem; }
   .kicker { display: flex; align-items: center; gap: .6rem; font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; color: var(--text-3); margin-bottom: 1rem; }
@@ -72,14 +78,16 @@
     <p class="que">El laboratorio abierto de catastral.cl: proyectos sobre el catastro de Chile que publicamos
     gratis y sin registro, para la comunidad inmobiliaria: corredores, tasadores, arquitectos,
     inversionistas, estudiantes y vecinos que quieren entender un predio.</p>
-    <p class="porque"><b>¿Por qué abierto?</b> Porque los datos del predio son públicos: los produce el Estado a través
-    de diversos actores locales y centrales, como los municipios y sus Direcciones de Obras, los Conservadores de
-    Bienes Raíces y el SII. Lo que faltaba era tenerlos juntos, limpios y a la vista. Catastral.cl vive de servir esos datos en volumen (comunas, regiones, el país, API y
-    plataforma) y de vender inteligencia y aplicaciones construidas sobre ellos. El Lab devuelve a la comunidad la consulta de a uno, con el código y el método publicados para
-    que cualquiera los revise, los corrija o los mejore.</p>
+    <form class="buscar" id="buscar" autocomplete="off">
+      <input id="comuna" list="comunas" placeholder="Comuna" aria-label="Comuna"><datalist id="comunas"></datalist>
+      <input id="q" placeholder="Dirección (ej. Apoquindo 3001) o rol manzana-predio" aria-label="Dirección o rol">
+      <button type="submit">Buscar el predio →</button>
+    </form>
+    <div id="error" role="alert"></div>
     <div class="cta">
-      <a class="pri" href="https://catastral.cl">Conocer catastral.cl →</a>
+      <a href="#proyectos">Ver los proyectos ↓</a>
       <a href="https://github.com/catastral-cl">Código y método en GitHub</a>
+      <a href="https://catastral.cl">catastral.cl</a>
     </div>
   </div>
 </section>
@@ -95,32 +103,35 @@
     </div>
   </header>
 
-  <ul class="proyectos">
+  <ul class="proyectos" id="proyectos">
     <li><a class="card" href="/ficha">
       <span class="estado">en línea</span>
       <h2>Ficha de un predio <span class="arrow">→</span></h2>
-      <p>Todo lo público de un rol del SII en una sola página: avalúo fiscal y contribuciones con su serie
-      semestral, construcciones y superficies, polígono, compraventas inscritas con fecha y monto, ventas
-      cercanas y la norma del plan regulador. Lo que otros cobran por ver, aquí a la vista.</p>
+      <p>Avalúo y contribuciones con su serie, construcciones, polígono, compraventas inscritas, ventas cercanas y
+      norma del plan regulador. Todo lo público de un rol, en una página.</p>
       <div class="meta">Ficha por rol · Catastro SII · F.2890 · TGR · PRC</div>
     </a></li>
     <li><a class="card" href="/tasacion">
       <span class="estado beta">beta</span>
       <h2>Tasación abierta <span class="arrow">→</span></h2>
-      <p>Dos cifras para cualquier casa o departamento de Chile: la fórmula pura (catastro y compraventas inscritas)
-      y la misma con la oferta publicada como insumo, cada una con el error que obtuvo en las ventas reales del
-      último año. Fórmula publicada, comparables declarados, error medido. Validación prospectiva en curso.</p>
+      <p>Dos cifras para cualquier casa o departamento: la fórmula pura y la misma con la oferta publicada, cada una
+      con su error medido en ventas reales. Fórmula y comparables a la vista.</p>
       <div class="meta">Tasación por rol · Catastro SII · F.2890 · avisos de venta por zona</div>
     </a></li>
     <li><a class="card" href="https://exp.catastral.cl/derrame">
       <span class="estado">en línea</span>
       <h2>El suelo agrícola que riega el Mapocho <span class="arrow">→</span></h2>
-      <p>Cuánto suelo agrícola de la Región Metropolitana y San Antonio queda junto a los ríos y canales que
-      llevan el agua del derrame de Los Bronces (2026), predio por predio: bajo riego hoy o cultivable mañana.
-      Visualización 3D, tablas y método reproducible.</p>
+      <p>Cuánto suelo agrícola de la RM y San Antonio queda junto a los ríos y canales que llevan el agua del derrame
+      de Los Bronces (2026), predio por predio, en 3D y con método reproducible.</p>
       <div class="meta">Catastro SII · Suelos CIREN · Canales CNR · Derechos DGA</div>
     </a></li>
   </ul>
+
+  <section class="abierto" id="abierto"><h2>¿Por qué abierto?</h2><p> Porque los datos del predio son públicos: los produce el Estado a través
+    de diversos actores locales y centrales, como los municipios y sus Direcciones de Obras, los Conservadores de
+    Bienes Raíces y el SII. Lo que faltaba era tenerlos juntos, limpios y a la vista. Catastral.cl vive de servir esos datos en volumen (comunas, regiones, el país, API y
+    plataforma) y de vender inteligencia y aplicaciones construidas sobre ellos. El Lab devuelve a la comunidad la consulta de a uno, con el código y el método publicados para
+    que cualquiera los revise, los corrija o los mejore.</p></section>
 
   <footer>
     <a href="https://catastral.cl">catastral.cl, datos catastrales de Chile</a> ·
@@ -128,5 +139,6 @@
     <a href="https://exp.catastral.cl">experimentos</a>
   </footer>
 </div>
+<script src="/lab.js?v=20261227a"></script>
 </body>
 </html>
