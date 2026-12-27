@@ -41,6 +41,8 @@ de la organización: [`CONTRIBUTING.md`](https://github.com/catastral-cl/.github
    (el servidor se pasa por la variable `DEPLOY_HOST`; nunca se escribe en el repositorio).
 3. Una fila en la tabla de arriba y una tarjeta en `web/index.html` de este repositorio.
 
+Antes de publicar, cada página se prueba a 390 px de ancho (viewport móvil real, no una ventana angosta): nada debe desbordar ni forzar el viewport.
+
 ## Licencia
 
 Código bajo licencia MIT (`LICENSE`). Los datos derivados del SII y de otras fuentes públicas se publican con su fuente;
