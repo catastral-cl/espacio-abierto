@@ -40,15 +40,19 @@
   .hero .cta a.sec { color: #fff; padding: .5rem .9rem; border: 1px solid #475569; border-radius: 6px; }
   .hero .cta a.sec:hover { border-color: var(--lima); text-decoration: none; }
   @media (max-width: 600px) { .hero .buscar { grid-template-columns: 1fr; } }
-  .volumen { margin-top: 3rem; padding: 1.5rem; border: 1px solid var(--text); border-radius: 10px; }
-  .volumen h2 { font-family: var(--font-serif); font-weight: 400; font-size: 1.45rem; }
-  .volumen p { color: var(--text-2); margin-top: .4rem; }
-  .volumen p a { color: var(--text); font-weight: 500; }
-  .volumen ul { list-style: none; display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1rem; }
-  .volumen li a { display: inline-block; padding: .55rem .9rem; border: 1px solid var(--border); border-radius: 999px; text-decoration: none; color: var(--text-2); font-size: .92rem; transition: border-color .15s ease, background .15s ease; }
-  .volumen li a b { color: var(--text); font-weight: 600; }
-  .volumen li a:hover { border-color: var(--text); background: var(--bg-alt); }
-  .volumen .ext { color: var(--text-3); margin-left: .2rem; }
+  /* catastral.cl: banda oscura como el hero, para que no se lea como un cuarto proyecto */
+  .volumen { margin-top: 3rem; padding: 1.75rem 1.75rem 1.6rem; background: var(--text); color: #fff; border-radius: 12px; }
+  .volumen .kicker { color: #94a3b8; margin-bottom: .6rem; }
+  .volumen h2 { font-family: var(--font-serif); font-weight: 400; font-size: 1.6rem; color: #fff; }
+  .volumen h2 em { font-style: normal; color: var(--lima); }
+  .volumen p { color: #cbd5e1; margin-top: .5rem; max-width: 56ch; }
+  .volumen .acc { margin-top: 1.1rem; display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; }
+  .volumen .acc a { text-decoration: none; font-size: .92rem; padding: .6rem 1rem; border-radius: 6px; border: 1px solid #475569; color: #fff; transition: border-color .15s ease, background .15s ease; }
+  .volumen .acc a:hover { border-color: var(--lima); }
+  .volumen .acc a.pri { background: var(--lima); color: var(--text); border-color: var(--lima); font-weight: 600; }
+  .volumen .acc a.pri:hover { background: #bef264; }
+  .volumen .acc a b { font-weight: 600; }
+  .volumen .acc .ext { color: #94a3b8; margin-left: .2rem; }
   .abierto { margin-top: 2rem; padding: 1.25rem 1.5rem; background: var(--bg-alt); border-left: 3px solid var(--lima); border-radius: 0 10px 10px 0; color: var(--text-2); font-size: .92rem; max-width: 64ch; }
   .abierto a { color: var(--text); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--lima); }
   .abierto h2 { font-family: var(--font-serif); font-weight: 400; font-size: 1.25rem; color: var(--text); margin-bottom: .4rem; }
@@ -141,13 +145,15 @@
   </ul>
 
   <section class="volumen" id="volumen">
-    <h2>¿Necesitas más que un predio?</h2>
-    <p>El Lab consulta de a uno. Para trabajar con una comuna, una región o el país, con API o en la plataforma, eso lo hace <a href="https://catastral.cl">catastral.cl</a>.</p>
-    <ul>
-      <li><a href="https://catastral.cl/comprar"><b>Comprar datos</b> · comunas, regiones, el país <span class="ext">↗</span></a></li>
-      <li><a href="https://developers.catastral.cl"><b>API</b> · para desarrolladores <span class="ext">↗</span></a></li>
-      <li><a href="https://catastral.cl/licencias"><b>Licencias</b> · uso académico y plataforma <span class="ext">↗</span></a></li>
-    </ul>
+    <div class="kicker">catastral.cl</div>
+    <h2>¿Necesitas más que <em>un</em> predio?</h2>
+    <p>El Lab consulta de a uno. Para trabajar con una comuna, una región o el país, con API o en la plataforma, eso lo hace catastral.cl.</p>
+    <div class="acc">
+      <a class="pri" href="https://catastral.cl">Conocer catastral.cl →</a>
+      <a href="https://catastral.cl/comprar"><b>Comprar datos</b> <span class="ext">↗</span></a>
+      <a href="https://developers.catastral.cl"><b>API</b> <span class="ext">↗</span></a>
+      <a href="https://catastral.cl/licencias"><b>Licencias</b> <span class="ext">↗</span></a>
+    </div>
   </section>
   <section class="abierto" id="abierto"><h2>¿Por qué abierto?</h2><p> Porque los datos del predio son públicos: los produce el Estado a través
     de diversos actores locales y centrales, como los municipios y sus Direcciones de Obras, los Conservadores de
