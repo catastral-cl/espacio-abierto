@@ -2,7 +2,7 @@
 
 Sub-sello de Catastral para el espacio abierto (lab.catastral.cl, org GitHub `catastral-cl`).
 Decidido por Cris el 27-12-2026 a partir del lienzo
-https://claude.ai/artifact/6vz9KJURVSUmniaVDhyZiD (ronda 1 opción A, ronda 2 variante A3 «todo en puntos»).
+(ronda 1 opción A, ronda 2 variante A3 «todo en puntos»).
 
 ## Idea
 La parcela de Catastral (mismo polígono y misma faceta lima), pero dibujada en **puntos** en vez de trazo
