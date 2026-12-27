@@ -1,4 +1,4 @@
-<p align="center"><img src="marca/logo-catastral.svg" width="96" alt="Catastral"></p>
+<p align="center"><img src="marca/lab_h.svg" width="260" alt="Lab Catastral"></p>
 
 # Espacio abierto · Lab Catastral
 
