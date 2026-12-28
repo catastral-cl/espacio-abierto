@@ -13,5 +13,7 @@ $('#buscar').addEventListener('submit', e => {
   if (!txt || !c) { err.textContent = 'Elige una comuna de la lista.'; $('#comuna').focus(); return; }
   if (!q) { err.textContent = 'Escribe una dirección (calle y número) o un rol manzana-predio.'; $('#q').focus(); return; }
   const rol = q.match(/^(\d{1,5})\s*[-\/. ]\s*(\d{1,5})$/);
+  if (window.medir) medir('buscar_portada', {comuna: titulo(c.nombre), modo: rol ? 'rol' : 'direccion'});
   location.href = rol ? `/ficha?c=${c.comuna}&r=${+rol[1]}-${+rol[2]}` : `/ficha?c=${c.comuna}&q=${encodeURIComponent(q)}`;
 });
+document.querySelectorAll('#proyectos a.card').forEach(a => a.addEventListener('click', () => { if (window.medir) medir('proyecto_click', {proyecto: a.getAttribute('href')}); }));
